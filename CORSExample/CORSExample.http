@@ -1,0 +1,6 @@
+@CORSExample_HostAddress = http://localhost:5109
+
+GET {{CORSExample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
